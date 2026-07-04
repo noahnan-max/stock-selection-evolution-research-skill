@@ -1,0 +1,238 @@
+{
+  "source_note": "Noah provided screenshots plus the WeChat article URL. This file stores non-verbatim structured facts from the public excerpt, not Huatai's full report text or code.",
+  "source": {
+    "article_url": "https://mp.weixin.qq.com/s/5ERIAdoHCmu1JhzA0Me5yQ",
+    "article_title": "华泰 | 金工深度：自进化Skill—选股策略的自动迭代",
+    "report_title": "自进化Skill：选股策略的自动迭代",
+    "report_date": "2026-05-25",
+    "article_publish_time": "2026-05-28 07:37:08",
+    "authors": ["沈洋", "何康"],
+    "series": "人工智能104：AutoResearch与选股策略自进化"
+  },
+  "sample_splits": {
+    "train": {
+      "start": "2014-12-31",
+      "end": "2018-12-28",
+      "use": "strategy generation and first screening",
+      "purpose": "establish base logic and observe long-term stability"
+    },
+    "valid": {
+      "start": "2018-12-28",
+      "end": "2020-12-31",
+      "use": "version retention decision",
+      "purpose": "compare candidate versions and decide rollback"
+    },
+    "test": {
+      "start": "2020-12-31",
+      "end": "2026-04-30",
+      "use": "holdout only",
+      "purpose": "manual final review and true out-of-sample risk check"
+    }
+  },
+  "skill_components": [
+    {
+      "component": "strategy_protocol",
+      "file": "SKILL.md",
+      "function": "define logic, iteration discipline and prohibitions",
+      "design_rule": "protect core strategy and avoid changing logic only to improve indicators"
+    },
+    {
+      "component": "parameter_config",
+      "file": "skill_config.yaml",
+      "function": "define universe, factor groups, weights and portfolio parameters",
+      "design_rule": "prefer parameter changes in config instead of code edits"
+    },
+    {
+      "component": "portfolio_generation",
+      "file": "skill_strategy_gen.py",
+      "function": "generate versioned positions, scores and rebalance records",
+      "design_rule": "read config only and do not edit common tools every experiment"
+    },
+    {
+      "component": "segmented_backtest",
+      "file": "skill_strategy_backtest.py",
+      "function": "run train, validation and test backtests separately",
+      "design_rule": "test split is final review only, not part of the iteration loop"
+    },
+    {
+      "component": "version_directory",
+      "file": "result/skills/{skill_name}/v{version}/",
+      "function": "persist configs, positions and result files",
+      "design_rule": "avoid overwriting old results and keep traceable paths"
+    }
+  ],
+  "initial_strategy": {
+    "name": "稳健低波价值优选",
+    "universe": "全A股为基础股票池；要求可交易、ROE为正、估值因子可得、流通市值和成交额数据无缺失",
+    "tradability_filters": {
+      "float_market_cap_quantile": 0.35,
+      "amount_20d_quantile": 0.40,
+      "fallback": "候选数量不足时回退到更宽松阈值"
+    },
+    "value_base_pool": {
+      "value_factor": "EP_TTM",
+      "profitability_anchor": "ROE_TTM",
+      "comparison_scope": "industry-relative regression in the original description",
+      "keep": "top one-third by favorable residual",
+      "fallback": "looser threshold if base pool is too small"
+    },
+    "score_groups": {
+      "leader": {
+        "weight": 0.333333,
+        "original_factors": ["ROIC_TTM", "revenue scale"]
+      },
+      "dividend": {
+        "weight": 0.333333,
+        "original_factors": ["two-year average dividend yield", "two-year average dividend-price ratio", "operating cashflow yield", "60-day volatility"]
+      },
+      "growth_stability": {
+        "weight": 0.333334,
+        "original_factors": ["net profit growth", "profit growth stability"]
+      }
+    },
+    "portfolio": {
+      "rebalance": "monthly",
+      "target_holdings": 30,
+      "buffer_pool": 45,
+      "max_weight_per_stock": 0.05,
+      "weighting": "inverse downside volatility",
+      "timing": "no market timing or position timing in the initial version"
+    }
+  },
+  "reported_test_metrics": [
+    {
+      "version": "v0.0.0",
+      "label": "initial",
+      "annual_return": 0.1347,
+      "annual_volatility": 0.1946,
+      "sharpe": 0.69,
+      "max_drawdown": 0.2559,
+      "calmar": 0.53,
+      "annual_turnover": 10.66,
+      "monthly_win_rate": 0.5,
+      "quarterly_win_rate": 0.5909,
+      "semiannual_win_rate": 0.6364,
+      "annual_win_rate": 0.8333
+    },
+    {
+      "version": "v0.1.4",
+      "label": "iteration_4",
+      "annual_return": 0.1262,
+      "annual_volatility": 0.1768,
+      "sharpe": 0.71,
+      "max_drawdown": 0.2013,
+      "calmar": 0.63,
+      "annual_turnover": 10.03,
+      "monthly_win_rate": 0.5,
+      "quarterly_win_rate": 0.6818,
+      "semiannual_win_rate": 0.6364,
+      "annual_win_rate": 0.8333
+    },
+    {
+      "version": "v0.1.5",
+      "label": "iteration_5",
+      "annual_return": 0.1345,
+      "annual_volatility": 0.1839,
+      "sharpe": 0.73,
+      "max_drawdown": 0.2023,
+      "calmar": 0.66,
+      "annual_turnover": 9.93,
+      "monthly_win_rate": 0.5156,
+      "quarterly_win_rate": 0.6364,
+      "semiannual_win_rate": 0.7273,
+      "annual_win_rate": 0.8333
+    },
+    {
+      "version": "v0.1.7",
+      "label": "iteration_7",
+      "annual_return": 0.1292,
+      "annual_volatility": 0.1766,
+      "sharpe": 0.73,
+      "max_drawdown": 0.2163,
+      "calmar": 0.6,
+      "annual_turnover": 9.93,
+      "monthly_win_rate": 0.5156,
+      "quarterly_win_rate": 0.6818,
+      "semiannual_win_rate": 0.6364,
+      "annual_win_rate": 0.8333
+    },
+    {
+      "version": "v0.1.9",
+      "label": "iteration_9",
+      "annual_return": 0.1363,
+      "annual_volatility": 0.1721,
+      "sharpe": 0.79,
+      "max_drawdown": 0.1823,
+      "calmar": 0.75,
+      "annual_turnover": 9.22,
+      "monthly_win_rate": 0.5156,
+      "quarterly_win_rate": 0.6818,
+      "semiannual_win_rate": 0.7273,
+      "annual_win_rate": 0.8333
+    },
+    {
+      "version": "v0.2.15",
+      "label": "iteration_24",
+      "annual_return": 0.1453,
+      "annual_volatility": 0.1779,
+      "sharpe": 0.82,
+      "max_drawdown": 0.182,
+      "calmar": 0.8,
+      "annual_turnover": 9.42,
+      "monthly_win_rate": 0.5,
+      "quarterly_win_rate": 0.6818,
+      "semiannual_win_rate": 0.7273,
+      "annual_win_rate": 0.8333
+    },
+    {
+      "version": "v0.2.19",
+      "label": "iteration_28",
+      "annual_return": 0.1536,
+      "annual_volatility": 0.1771,
+      "sharpe": 0.87,
+      "max_drawdown": 0.1801,
+      "calmar": 0.85,
+      "annual_turnover": 9.25,
+      "monthly_win_rate": 0.4844,
+      "quarterly_win_rate": 0.6818,
+      "semiannual_win_rate": 0.7273,
+      "annual_win_rate": 0.8333
+    },
+    {
+      "version": "v0.2.27",
+      "label": "iteration_36",
+      "annual_return": 0.1567,
+      "annual_volatility": 0.1758,
+      "sharpe": 0.89,
+      "max_drawdown": 0.1938,
+      "calmar": 0.81,
+      "annual_turnover": 8.7,
+      "monthly_win_rate": 0.5313,
+      "quarterly_win_rate": 0.5909,
+      "semiannual_win_rate": 0.7273,
+      "annual_win_rate": 0.8333
+    }
+  ],
+  "chart_claims": [
+    {
+      "figure": "framework_diagram",
+      "claim": "strategy protocol, version records and split isolation are separate layers"
+    },
+    {
+      "figure": "train_sharpe_trend",
+      "claim": "training Sharpe changes quickly in early experiments and then stabilizes"
+    },
+    {
+      "figure": "valid_sharpe_trend",
+      "claim": "validation Sharpe rises from around 1.05 toward around 1.29 across retained versions"
+    },
+    {
+      "figure": "test_equity_curves",
+      "claim": "retained versions generally outperform the initial version on test equity"
+    },
+    {
+      "figure": "split_sharpe_by_version",
+      "claim": "validation improves more clearly than test, while train remains lower and less monotonic"
+    }
+  ]
+}

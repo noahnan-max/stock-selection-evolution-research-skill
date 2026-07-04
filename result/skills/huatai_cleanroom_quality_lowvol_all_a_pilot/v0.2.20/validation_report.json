@@ -1,0 +1,136 @@
+{
+  "replication_status": "partial_clean_room_replication",
+  "local_smoke_status": "completed",
+  "data_inventory": {
+    "market": {
+      "row_count": 1662810,
+      "symbol_count": 700,
+      "date_start": "2014-12-31",
+      "date_end": "2026-04-30"
+    },
+    "financial": {
+      "row_count": 53281,
+      "symbol_count": 700,
+      "ann_date_start": "2015-01-31",
+      "ann_date_end": "2026-05-15"
+    },
+    "daily_basic": {
+      "row_count": 1662810,
+      "symbol_count": 700,
+      "date_start": "2014-12-31",
+      "date_end": "2026-04-30"
+    },
+    "stock_basic": {
+      "symbol_count": 5525
+    }
+  },
+  "known_gaps": [
+    "当前使用中证500+200只非中证500分层样本作为全A代理池，尚未使用完整历史全A可交易股票池。",
+    "行业分组来自Tushare当前stock_basic元数据，尚未做历史行业变更回溯。",
+    "ROIC、收入规模和利润增长稳定性已进入近似实现，但仍需与华泰精确定义逐项校验。",
+    "股息防御已使用Tushare daily_basic两年均值近似；仍需与华泰两年平均股息收益和股利价格比精确定义做一致性校验。",
+    "已加入上市时长过滤；费用、停牌、涨跌停、ST、行业豁免和成交口径仍需按原报告或代码补齐。",
+    "当前36个候选为clean-room近似路径；尚未取得华泰内部候选生成逻辑和每轮变更原始文本。"
+  ],
+  "split_results": {
+    "train": {
+      "split": "train",
+      "status": "ok",
+      "coverage": "full",
+      "requested_start": "2014-12-31",
+      "requested_end": "2018-12-28",
+      "effective_start": "2014-12-31",
+      "effective_end": "2018-12-28",
+      "first_trade_date": "2015-01-05",
+      "permission": "strategy_generation_and_first_screening",
+      "metrics": {
+        "n_days": 969,
+        "cumulative_return": -0.046254,
+        "annual_return": -0.01224,
+        "annual_volatility": 0.258926,
+        "sharpe": 0.083334,
+        "max_drawdown": 0.333731,
+        "calmar": -0.036678,
+        "annual_turnover": 2.46121,
+        "monthly_win_rate": 0.479167,
+        "quarterly_win_rate": 0.5,
+        "semiannual_win_rate": 0.5,
+        "annual_win_rate": 0.75,
+        "rebalance_count": 41
+      }
+    },
+    "valid": {
+      "split": "valid",
+      "status": "ok",
+      "coverage": "full",
+      "requested_start": "2018-12-28",
+      "requested_end": "2020-12-31",
+      "effective_start": "2018-12-28",
+      "effective_end": "2020-12-31",
+      "first_trade_date": "2018-12-28",
+      "permission": "version_retention_decision",
+      "metrics": {
+        "n_days": 487,
+        "cumulative_return": 0.529651,
+        "annual_return": 0.246,
+        "annual_volatility": 0.223107,
+        "sharpe": 1.098218,
+        "max_drawdown": 0.180039,
+        "calmar": 1.366372,
+        "annual_turnover": 3.412871,
+        "monthly_win_rate": 0.416667,
+        "quarterly_win_rate": 0.625,
+        "semiannual_win_rate": 0.75,
+        "annual_win_rate": 1.0,
+        "rebalance_count": 24
+      }
+    },
+    "test": {
+      "split": "test",
+      "status": "ok",
+      "coverage": "full",
+      "requested_start": "2020-12-31",
+      "requested_end": "2026-04-30",
+      "effective_start": "2020-12-31",
+      "effective_end": "2026-04-30",
+      "first_trade_date": "2020-12-31",
+      "permission": "final_holdout_review_only",
+      "metrics": {
+        "n_days": 1289,
+        "cumulative_return": 0.872636,
+        "annual_return": 0.130485,
+        "annual_volatility": 0.185962,
+        "sharpe": 0.752879,
+        "max_drawdown": 0.242439,
+        "calmar": 0.538218,
+        "annual_turnover": 2.911721,
+        "monthly_win_rate": 0.609375,
+        "quarterly_win_rate": 0.636364,
+        "semiannual_win_rate": 0.727273,
+        "annual_win_rate": 0.833333,
+        "rebalance_count": 62
+      }
+    }
+  },
+  "comparison_to_reported_initial_version": {
+    "target_version": "v0.0.0",
+    "exact_reproduction_claim": false,
+    "reason": "当前长样本已覆盖训练/验证/测试窗口，但股票池、行业分组、部分因子和交易约束仍未与华泰原报告完全一致。",
+    "initial_version_metric_delta": {
+      "annual_return": -0.004215,
+      "annual_volatility": -0.008638,
+      "sharpe": 0.062879,
+      "max_drawdown": -0.013461,
+      "annual_turnover": -7.748279
+    }
+  },
+  "figure_status": {
+    "status": "created_svg_fallback",
+    "reason": "matplotlib unavailable: No module named 'matplotlib'",
+    "files": [
+      "result/skills/huatai_cleanroom_quality_lowvol_all_a_pilot/v0.2.20/figures/sharpe_by_split.svg",
+      "result/skills/huatai_cleanroom_quality_lowvol_all_a_pilot/v0.2.20/figures/test_equity_curve.svg",
+      "result/skills/huatai_cleanroom_quality_lowvol_all_a_pilot/v0.2.20/figures/test_metrics_panel.svg"
+    ]
+  }
+}

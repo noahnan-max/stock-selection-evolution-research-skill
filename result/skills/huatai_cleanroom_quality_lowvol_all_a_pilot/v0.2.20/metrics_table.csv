@@ -1,0 +1,4 @@
+annual_return,annual_turnover,annual_volatility,annual_win_rate,calmar,coverage,cumulative_return,effective_end,effective_start,max_drawdown,monthly_win_rate,n_days,quarterly_win_rate,rebalance_count,semiannual_win_rate,sharpe,split
+-0.01224,2.46121,0.258926,0.75,-0.036678,full,-0.046254,2018-12-28,2014-12-31,0.333731,0.479167,969,0.5,41,0.5,0.083334,train
+0.246,3.412871,0.223107,1.0,1.366372,full,0.529651,2020-12-31,2018-12-28,0.180039,0.416667,487,0.625,24,0.75,1.098218,valid
+0.130485,2.911721,0.185962,0.833333,0.538218,full,0.872636,2026-04-30,2020-12-31,0.242439,0.609375,1289,0.636364,62,0.727273,0.752879,test

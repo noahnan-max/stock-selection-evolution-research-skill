@@ -1,0 +1,78 @@
+skill:
+  name: huatai_cleanroom_quality_lowvol
+  version: v0.0.0
+  result_root: huatai_cleanroom_replication/result/skills
+
+data:
+  market_snapshot: prototype_output/snapshots/huatai_zz500_2014_2026/canonical/daily_bar.jsonl
+  financial_snapshot: prototype_output/snapshots/huatai_zz500_2014_2026/canonical/fina_indicator.jsonl
+  daily_basic_snapshot: prototype_output/snapshots/huatai_zz500_2014_2026/canonical/daily_basic.jsonl
+  stock_basic_snapshot: prototype_output/snapshots/huatai_zz500_2014_2026/canonical/stock_basic.jsonl
+  benchmark_snapshot: prototype_output/snapshots/bench_zz500_2020/index_daily.jsonl
+  reference_claims: huatai_cleanroom_replication/reference_claims.json
+
+sample_splits:
+  train:
+    start: "2014-12-31"
+    end: "2018-12-28"
+    permission: strategy_generation_and_first_screening
+  valid:
+    start: "2018-12-28"
+    end: "2020-12-31"
+    permission: version_retention_decision
+  test:
+    start: "2020-12-31"
+    end: "2026-04-30"
+    permission: final_holdout_review_only
+
+strategy:
+  profile: stable_lowvol_value_selection
+  hold_n: 30
+  buffer_n: 45
+  rebalance_days: 21
+  cost_bps_per_side: 30
+  min_history_days: 120
+  min_listed_days: 250
+  vol_lookback_days: 250
+  adv_lookback_days: 20
+  dividend_lookback_days: 504
+  dividend_min_observations: 60
+  min_adv_20d: 20000
+  adv_quantile_floor: 0.40
+  market_cap_quantile_floor: 0.35
+  fallback_adv_quantile_floor: 0.20
+  value_residual_keep_quantile: 0.33
+  fallback_value_residual_keep_quantile: 0.50
+  min_roe: 0.0
+  max_pe_ttm: 40.0
+  max_weight_per_stock: 0.05
+  weighting: inverse_downside_volatility
+  industry_grouping: true
+  factor_groups:
+    leader:
+      weight: 0.333333
+      factors:
+        - {name: roic, direction: 1}
+        - {name: revenue_scale, direction: 1}
+        - {name: debt_to_assets, direction: -1}
+    dividend_defense:
+      weight: 0.333333
+      factors:
+        - {name: earnings_yield, direction: 1}
+        - {name: dividend_yield_2y_avg, direction: 1}
+        - {name: dividend_price_ratio_2y_avg, direction: 1}
+        - {name: ocf_to_profit, direction: 1}
+        - {name: downside_volatility, direction: -1}
+    growth_stability:
+      weight: 0.333334
+      factors:
+        - {name: netprofit_yoy, direction: 1}
+        - {name: profit_growth_stability, direction: 1}
+        - {name: volatility, direction: -1}
+        - {name: pb, direction: -1}
+
+evaluation:
+  primary_metric: sharpe
+  annualization_days: 252
+  test_used_once: true
+  compare_reported_initial_version: v0.0.0

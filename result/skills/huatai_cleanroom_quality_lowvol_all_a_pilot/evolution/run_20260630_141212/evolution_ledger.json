@@ -1,0 +1,1992 @@
+{
+  "run_id": "run_20260630_141212",
+  "versions": [
+    {
+      "iteration": 0,
+      "version": "v0.0.0",
+      "note": "base stable low-vol value profile",
+      "mutation": {},
+      "valid": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2018-12-28",
+        "effective_end": "2020-12-31",
+        "first_trade_date": "2018-12-28",
+        "metrics": {
+          "n_days": 487,
+          "cumulative_return": 0.439362,
+          "annual_return": 0.207385,
+          "annual_volatility": 0.223919,
+          "sharpe": 0.954264,
+          "max_drawdown": 0.187722,
+          "calmar": 1.104745,
+          "annual_turnover": 3.464692,
+          "monthly_win_rate": 0.416667,
+          "quarterly_win_rate": 0.625,
+          "semiannual_win_rate": 0.75,
+          "annual_win_rate": 1.0,
+          "rebalance_count": 24
+        }
+      },
+      "test": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2020-12-31",
+        "effective_end": "2026-04-30",
+        "first_trade_date": "2020-12-31",
+        "metrics": {
+          "n_days": 1289,
+          "cumulative_return": 0.725724,
+          "annual_return": 0.112572,
+          "annual_volatility": 0.182274,
+          "sharpe": 0.676717,
+          "max_drawdown": 0.179469,
+          "calmar": 0.627249,
+          "annual_turnover": 3.250154,
+          "monthly_win_rate": 0.515625,
+          "quarterly_win_rate": 0.681818,
+          "semiannual_win_rate": 0.727273,
+          "annual_win_rate": 0.833333,
+          "rebalance_count": 62
+        }
+      },
+      "retained": true,
+      "selection_rule": "candidate patches are applied to the current validation champion; retained only if validation Sharpe improves; test is not used for selection"
+    },
+    {
+      "iteration": 1,
+      "version": "v0.1.1",
+      "note": "looser value residual pool",
+      "mutation": {
+        "strategy.value_residual_keep_quantile": 0.25
+      },
+      "valid": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2018-12-28",
+        "effective_end": "2020-12-31",
+        "first_trade_date": "2018-12-28",
+        "metrics": {
+          "n_days": 487,
+          "cumulative_return": 0.431915,
+          "annual_return": 0.204148,
+          "annual_volatility": 0.223243,
+          "sharpe": 0.944576,
+          "max_drawdown": 0.184181,
+          "calmar": 1.10841,
+          "annual_turnover": 3.593176,
+          "monthly_win_rate": 0.5,
+          "quarterly_win_rate": 0.625,
+          "semiannual_win_rate": 0.75,
+          "annual_win_rate": 1.0,
+          "rebalance_count": 24
+        }
+      },
+      "test": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2020-12-31",
+        "effective_end": "2026-04-30",
+        "first_trade_date": "2020-12-31",
+        "metrics": {
+          "n_days": 1289,
+          "cumulative_return": 0.720124,
+          "annual_return": 0.111865,
+          "annual_volatility": 0.183005,
+          "sharpe": 0.67125,
+          "max_drawdown": 0.189891,
+          "calmar": 0.589101,
+          "annual_turnover": 3.149822,
+          "monthly_win_rate": 0.515625,
+          "quarterly_win_rate": 0.681818,
+          "semiannual_win_rate": 0.727273,
+          "annual_win_rate": 0.833333,
+          "rebalance_count": 62
+        }
+      },
+      "retained": false,
+      "selection_rule": "candidate patches are applied to the current validation champion; retained only if validation Sharpe improves; test is not used for selection"
+    },
+    {
+      "iteration": 2,
+      "version": "v0.1.2",
+      "note": "mildly looser value residual pool",
+      "mutation": {
+        "strategy.value_residual_keep_quantile": 0.28
+      },
+      "valid": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2018-12-28",
+        "effective_end": "2020-12-31",
+        "first_trade_date": "2018-12-28",
+        "metrics": {
+          "n_days": 487,
+          "cumulative_return": 0.447573,
+          "annual_return": 0.210944,
+          "annual_volatility": 0.224504,
+          "sharpe": 0.96563,
+          "max_drawdown": 0.184154,
+          "calmar": 1.145474,
+          "annual_turnover": 3.560308,
+          "monthly_win_rate": 0.5,
+          "quarterly_win_rate": 0.625,
+          "semiannual_win_rate": 0.75,
+          "annual_win_rate": 1.0,
+          "rebalance_count": 24
+        }
+      },
+      "test": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2020-12-31",
+        "effective_end": "2026-04-30",
+        "first_trade_date": "2020-12-31",
+        "metrics": {
+          "n_days": 1289,
+          "cumulative_return": 0.712083,
+          "annual_return": 0.110847,
+          "annual_volatility": 0.182792,
+          "sharpe": 0.666785,
+          "max_drawdown": 0.183167,
+          "calmar": 0.605168,
+          "annual_turnover": 3.228926,
+          "monthly_win_rate": 0.53125,
+          "quarterly_win_rate": 0.636364,
+          "semiannual_win_rate": 0.727273,
+          "annual_win_rate": 0.833333,
+          "rebalance_count": 62
+        }
+      },
+      "retained": true,
+      "selection_rule": "candidate patches are applied to the current validation champion; retained only if validation Sharpe improves; test is not used for selection"
+    },
+    {
+      "iteration": 3,
+      "version": "v0.1.3",
+      "note": "stricter value residual pool",
+      "mutation": {
+        "strategy.value_residual_keep_quantile": 0.4
+      },
+      "valid": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2018-12-28",
+        "effective_end": "2020-12-31",
+        "first_trade_date": "2018-12-28",
+        "metrics": {
+          "n_days": 487,
+          "cumulative_return": 0.37768,
+          "annual_return": 0.180329,
+          "annual_volatility": 0.224126,
+          "sharpe": 0.852339,
+          "max_drawdown": 0.213144,
+          "calmar": 0.84604,
+          "annual_turnover": 3.276778,
+          "monthly_win_rate": 0.458333,
+          "quarterly_win_rate": 0.625,
+          "semiannual_win_rate": 0.75,
+          "annual_win_rate": 1.0,
+          "rebalance_count": 24
+        }
+      },
+      "test": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2020-12-31",
+        "effective_end": "2026-04-30",
+        "first_trade_date": "2020-12-31",
+        "metrics": {
+          "n_days": 1289,
+          "cumulative_return": 0.649665,
+          "annual_return": 0.102811,
+          "annual_volatility": 0.184377,
+          "sharpe": 0.623348,
+          "max_drawdown": 0.219178,
+          "calmar": 0.469074,
+          "annual_turnover": 3.1898,
+          "monthly_win_rate": 0.515625,
+          "quarterly_win_rate": 0.681818,
+          "semiannual_win_rate": 0.727273,
+          "annual_win_rate": 0.833333,
+          "rebalance_count": 62
+        }
+      },
+      "retained": false,
+      "selection_rule": "candidate patches are applied to the current validation champion; retained only if validation Sharpe improves; test is not used for selection"
+    },
+    {
+      "iteration": 4,
+      "version": "v0.1.4",
+      "note": "lower PE ceiling",
+      "mutation": {
+        "strategy.max_pe_ttm": 30.0
+      },
+      "valid": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2018-12-28",
+        "effective_end": "2020-12-31",
+        "first_trade_date": "2018-12-28",
+        "metrics": {
+          "n_days": 487,
+          "cumulative_return": 0.377683,
+          "annual_return": 0.18033,
+          "annual_volatility": 0.220644,
+          "sharpe": 0.862294,
+          "max_drawdown": 0.221979,
+          "calmar": 0.812372,
+          "annual_turnover": 3.340346,
+          "monthly_win_rate": 0.416667,
+          "quarterly_win_rate": 0.625,
+          "semiannual_win_rate": 0.75,
+          "annual_win_rate": 1.0,
+          "rebalance_count": 24
+        }
+      },
+      "test": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2020-12-31",
+        "effective_end": "2026-04-30",
+        "first_trade_date": "2020-12-31",
+        "metrics": {
+          "n_days": 1289,
+          "cumulative_return": 0.643613,
+          "annual_return": 0.102018,
+          "annual_volatility": 0.182392,
+          "sharpe": 0.624201,
+          "max_drawdown": 0.223545,
+          "calmar": 0.456366,
+          "annual_turnover": 3.022531,
+          "monthly_win_rate": 0.515625,
+          "quarterly_win_rate": 0.636364,
+          "semiannual_win_rate": 0.727273,
+          "annual_win_rate": 0.833333,
+          "rebalance_count": 62
+        }
+      },
+      "retained": false,
+      "selection_rule": "candidate patches are applied to the current validation champion; retained only if validation Sharpe improves; test is not used for selection"
+    },
+    {
+      "iteration": 5,
+      "version": "v0.1.5",
+      "note": "higher PE ceiling",
+      "mutation": {
+        "strategy.max_pe_ttm": 50.0
+      },
+      "valid": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2018-12-28",
+        "effective_end": "2020-12-31",
+        "first_trade_date": "2018-12-28",
+        "metrics": {
+          "n_days": 487,
+          "cumulative_return": 0.490367,
+          "annual_return": 0.229338,
+          "annual_volatility": 0.226506,
+          "sharpe": 1.025754,
+          "max_drawdown": 0.172038,
+          "calmar": 1.333062,
+          "annual_turnover": 3.516936,
+          "monthly_win_rate": 0.458333,
+          "quarterly_win_rate": 0.625,
+          "semiannual_win_rate": 0.75,
+          "annual_win_rate": 1.0,
+          "rebalance_count": 24
+        }
+      },
+      "test": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2020-12-31",
+        "effective_end": "2026-04-30",
+        "first_trade_date": "2020-12-31",
+        "metrics": {
+          "n_days": 1289,
+          "cumulative_return": 0.553948,
+          "annual_return": 0.089998,
+          "annual_volatility": 0.183403,
+          "sharpe": 0.56181,
+          "max_drawdown": 0.242027,
+          "calmar": 0.371852,
+          "annual_turnover": 3.15907,
+          "monthly_win_rate": 0.484375,
+          "quarterly_win_rate": 0.636364,
+          "semiannual_win_rate": 0.727273,
+          "annual_win_rate": 0.833333,
+          "rebalance_count": 62
+        }
+      },
+      "retained": true,
+      "selection_rule": "candidate patches are applied to the current validation champion; retained only if validation Sharpe improves; test is not used for selection"
+    },
+    {
+      "iteration": 6,
+      "version": "v0.1.6",
+      "note": "lower market-cap floor",
+      "mutation": {
+        "strategy.market_cap_quantile_floor": 0.25
+      },
+      "valid": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2018-12-28",
+        "effective_end": "2020-12-31",
+        "first_trade_date": "2018-12-28",
+        "metrics": {
+          "n_days": 487,
+          "cumulative_return": 0.419916,
+          "annual_return": 0.198916,
+          "annual_volatility": 0.227596,
+          "sharpe": 0.911668,
+          "max_drawdown": 0.188505,
+          "calmar": 1.055228,
+          "annual_turnover": 3.645629,
+          "monthly_win_rate": 0.458333,
+          "quarterly_win_rate": 0.5,
+          "semiannual_win_rate": 0.75,
+          "annual_win_rate": 1.0,
+          "rebalance_count": 24
+        }
+      },
+      "test": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2020-12-31",
+        "effective_end": "2026-04-30",
+        "first_trade_date": "2020-12-31",
+        "metrics": {
+          "n_days": 1289,
+          "cumulative_return": 0.600794,
+          "annual_return": 0.096346,
+          "annual_volatility": 0.187564,
+          "sharpe": 0.584409,
+          "max_drawdown": 0.251394,
+          "calmar": 0.383247,
+          "annual_turnover": 3.288145,
+          "monthly_win_rate": 0.5,
+          "quarterly_win_rate": 0.636364,
+          "semiannual_win_rate": 0.636364,
+          "annual_win_rate": 0.666667,
+          "rebalance_count": 62
+        }
+      },
+      "retained": false,
+      "selection_rule": "candidate patches are applied to the current validation champion; retained only if validation Sharpe improves; test is not used for selection"
+    },
+    {
+      "iteration": 7,
+      "version": "v0.1.7",
+      "note": "higher market-cap floor",
+      "mutation": {
+        "strategy.market_cap_quantile_floor": 0.45
+      },
+      "valid": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2018-12-28",
+        "effective_end": "2020-12-31",
+        "first_trade_date": "2018-12-28",
+        "metrics": {
+          "n_days": 487,
+          "cumulative_return": 0.428284,
+          "annual_return": 0.202567,
+          "annual_volatility": 0.225811,
+          "sharpe": 0.930543,
+          "max_drawdown": 0.186716,
+          "calmar": 1.084893,
+          "annual_turnover": 3.496515,
+          "monthly_win_rate": 0.458333,
+          "quarterly_win_rate": 0.625,
+          "semiannual_win_rate": 0.75,
+          "annual_win_rate": 1.0,
+          "rebalance_count": 24
+        }
+      },
+      "test": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2020-12-31",
+        "effective_end": "2026-04-30",
+        "first_trade_date": "2020-12-31",
+        "metrics": {
+          "n_days": 1289,
+          "cumulative_return": 0.709412,
+          "annual_return": 0.110508,
+          "annual_volatility": 0.183524,
+          "sharpe": 0.663145,
+          "max_drawdown": 0.17847,
+          "calmar": 0.619195,
+          "annual_turnover": 3.062352,
+          "monthly_win_rate": 0.515625,
+          "quarterly_win_rate": 0.636364,
+          "semiannual_win_rate": 0.636364,
+          "annual_win_rate": 0.666667,
+          "rebalance_count": 62
+        }
+      },
+      "retained": false,
+      "selection_rule": "candidate patches are applied to the current validation champion; retained only if validation Sharpe improves; test is not used for selection"
+    },
+    {
+      "iteration": 8,
+      "version": "v0.1.8",
+      "note": "lower liquidity floor",
+      "mutation": {
+        "strategy.adv_quantile_floor": 0.3
+      },
+      "valid": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2018-12-28",
+        "effective_end": "2020-12-31",
+        "first_trade_date": "2018-12-28",
+        "metrics": {
+          "n_days": 487,
+          "cumulative_return": 0.463308,
+          "annual_return": 0.217737,
+          "annual_volatility": 0.216152,
+          "sharpe": 1.020289,
+          "max_drawdown": 0.190613,
+          "calmar": 1.142302,
+          "annual_turnover": 2.784667,
+          "monthly_win_rate": 0.416667,
+          "quarterly_win_rate": 0.625,
+          "semiannual_win_rate": 0.75,
+          "annual_win_rate": 1.0,
+          "rebalance_count": 24
+        }
+      },
+      "test": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2020-12-31",
+        "effective_end": "2026-04-30",
+        "first_trade_date": "2020-12-31",
+        "metrics": {
+          "n_days": 1289,
+          "cumulative_return": 0.984823,
+          "annual_return": 0.143417,
+          "annual_volatility": 0.178486,
+          "sharpe": 0.840393,
+          "max_drawdown": 0.159757,
+          "calmar": 0.897719,
+          "annual_turnover": 2.64765,
+          "monthly_win_rate": 0.53125,
+          "quarterly_win_rate": 0.681818,
+          "semiannual_win_rate": 0.909091,
+          "annual_win_rate": 0.833333,
+          "rebalance_count": 62
+        }
+      },
+      "retained": false,
+      "selection_rule": "candidate patches are applied to the current validation champion; retained only if validation Sharpe improves; test is not used for selection"
+    },
+    {
+      "iteration": 9,
+      "version": "v0.1.9",
+      "note": "higher liquidity floor",
+      "mutation": {
+        "strategy.adv_quantile_floor": 0.5
+      },
+      "valid": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2018-12-28",
+        "effective_end": "2020-12-31",
+        "first_trade_date": "2018-12-28",
+        "metrics": {
+          "n_days": 487,
+          "cumulative_return": 0.470193,
+          "annual_return": 0.220699,
+          "annual_volatility": 0.231517,
+          "sharpe": 0.977857,
+          "max_drawdown": 0.190226,
+          "calmar": 1.16019,
+          "annual_turnover": 4.21524,
+          "monthly_win_rate": 0.416667,
+          "quarterly_win_rate": 0.5,
+          "semiannual_win_rate": 1.0,
+          "annual_win_rate": 1.0,
+          "rebalance_count": 24
+        }
+      },
+      "test": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2020-12-31",
+        "effective_end": "2026-04-30",
+        "first_trade_date": "2020-12-31",
+        "metrics": {
+          "n_days": 1289,
+          "cumulative_return": 0.433846,
+          "annual_return": 0.072992,
+          "annual_volatility": 0.189718,
+          "sharpe": 0.466452,
+          "max_drawdown": 0.275113,
+          "calmar": 0.265315,
+          "annual_turnover": 3.841086,
+          "monthly_win_rate": 0.5,
+          "quarterly_win_rate": 0.590909,
+          "semiannual_win_rate": 0.636364,
+          "annual_win_rate": 0.666667,
+          "rebalance_count": 62
+        }
+      },
+      "retained": false,
+      "selection_rule": "candidate patches are applied to the current validation champion; retained only if validation Sharpe improves; test is not used for selection"
+    },
+    {
+      "iteration": 10,
+      "version": "v0.2.1",
+      "note": "mild dividend-defense tilt",
+      "mutation": {
+        "weight.leader": 0.3,
+        "weight.dividend_defense": 0.4,
+        "weight.growth_stability": 0.3
+      },
+      "valid": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2018-12-28",
+        "effective_end": "2020-12-31",
+        "first_trade_date": "2018-12-28",
+        "metrics": {
+          "n_days": 487,
+          "cumulative_return": 0.479539,
+          "annual_return": 0.224708,
+          "annual_volatility": 0.225875,
+          "sharpe": 1.01125,
+          "max_drawdown": 0.183772,
+          "calmar": 1.222757,
+          "annual_turnover": 3.393954,
+          "monthly_win_rate": 0.458333,
+          "quarterly_win_rate": 0.625,
+          "semiannual_win_rate": 0.75,
+          "annual_win_rate": 1.0,
+          "rebalance_count": 24
+        }
+      },
+      "test": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2020-12-31",
+        "effective_end": "2026-04-30",
+        "first_trade_date": "2020-12-31",
+        "metrics": {
+          "n_days": 1289,
+          "cumulative_return": 0.602787,
+          "annual_return": 0.096613,
+          "annual_volatility": 0.184089,
+          "sharpe": 0.593259,
+          "max_drawdown": 0.220462,
+          "calmar": 0.43823,
+          "annual_turnover": 3.086099,
+          "monthly_win_rate": 0.5,
+          "quarterly_win_rate": 0.636364,
+          "semiannual_win_rate": 0.636364,
+          "annual_win_rate": 0.666667,
+          "rebalance_count": 62
+        }
+      },
+      "retained": false,
+      "selection_rule": "candidate patches are applied to the current validation champion; retained only if validation Sharpe improves; test is not used for selection"
+    },
+    {
+      "iteration": 11,
+      "version": "v0.2.2",
+      "note": "strong dividend-defense tilt",
+      "mutation": {
+        "weight.leader": 0.25,
+        "weight.dividend_defense": 0.5,
+        "weight.growth_stability": 0.25
+      },
+      "valid": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2018-12-28",
+        "effective_end": "2020-12-31",
+        "first_trade_date": "2018-12-28",
+        "metrics": {
+          "n_days": 487,
+          "cumulative_return": 0.436695,
+          "annual_return": 0.206227,
+          "annual_volatility": 0.222675,
+          "sharpe": 0.954167,
+          "max_drawdown": 0.1881,
+          "calmar": 1.096365,
+          "annual_turnover": 3.352696,
+          "monthly_win_rate": 0.458333,
+          "quarterly_win_rate": 0.625,
+          "semiannual_win_rate": 0.75,
+          "annual_win_rate": 1.0,
+          "rebalance_count": 24
+        }
+      },
+      "test": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2020-12-31",
+        "effective_end": "2026-04-30",
+        "first_trade_date": "2020-12-31",
+        "metrics": {
+          "n_days": 1289,
+          "cumulative_return": 0.615595,
+          "annual_return": 0.098321,
+          "annual_volatility": 0.183292,
+          "sharpe": 0.603557,
+          "max_drawdown": 0.231786,
+          "calmar": 0.424187,
+          "annual_turnover": 3.075734,
+          "monthly_win_rate": 0.515625,
+          "quarterly_win_rate": 0.636364,
+          "semiannual_win_rate": 0.636364,
+          "annual_win_rate": 0.666667,
+          "rebalance_count": 62
+        }
+      },
+      "retained": false,
+      "selection_rule": "candidate patches are applied to the current validation champion; retained only if validation Sharpe improves; test is not used for selection"
+    },
+    {
+      "iteration": 12,
+      "version": "v0.2.3",
+      "note": "quality leader tilt",
+      "mutation": {
+        "weight.leader": 0.45,
+        "weight.dividend_defense": 0.3,
+        "weight.growth_stability": 0.25
+      },
+      "valid": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2018-12-28",
+        "effective_end": "2020-12-31",
+        "first_trade_date": "2018-12-28",
+        "metrics": {
+          "n_days": 487,
+          "cumulative_return": 0.456585,
+          "annual_return": 0.214839,
+          "annual_volatility": 0.235657,
+          "sharpe": 0.944528,
+          "max_drawdown": 0.179793,
+          "calmar": 1.194925,
+          "annual_turnover": 3.38164,
+          "monthly_win_rate": 0.458333,
+          "quarterly_win_rate": 0.5,
+          "semiannual_win_rate": 1.0,
+          "annual_win_rate": 1.0,
+          "rebalance_count": 24
+        }
+      },
+      "test": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2020-12-31",
+        "effective_end": "2026-04-30",
+        "first_trade_date": "2020-12-31",
+        "metrics": {
+          "n_days": 1289,
+          "cumulative_return": 0.630423,
+          "annual_return": 0.100284,
+          "annual_volatility": 0.190226,
+          "sharpe": 0.597688,
+          "max_drawdown": 0.251192,
+          "calmar": 0.399232,
+          "annual_turnover": 2.980214,
+          "monthly_win_rate": 0.5,
+          "quarterly_win_rate": 0.545455,
+          "semiannual_win_rate": 0.727273,
+          "annual_win_rate": 0.833333,
+          "rebalance_count": 62
+        }
+      },
+      "retained": false,
+      "selection_rule": "candidate patches are applied to the current validation champion; retained only if validation Sharpe improves; test is not used for selection"
+    },
+    {
+      "iteration": 13,
+      "version": "v0.2.4",
+      "note": "growth stability tilt",
+      "mutation": {
+        "weight.leader": 0.25,
+        "weight.dividend_defense": 0.3,
+        "weight.growth_stability": 0.45
+      },
+      "valid": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2018-12-28",
+        "effective_end": "2020-12-31",
+        "first_trade_date": "2018-12-28",
+        "metrics": {
+          "n_days": 487,
+          "cumulative_return": 0.373167,
+          "annual_return": 0.178326,
+          "annual_volatility": 0.219888,
+          "sharpe": 0.856795,
+          "max_drawdown": 0.179507,
+          "calmar": 0.993422,
+          "annual_turnover": 3.594987,
+          "monthly_win_rate": 0.5,
+          "quarterly_win_rate": 0.625,
+          "semiannual_win_rate": 0.75,
+          "annual_win_rate": 1.0,
+          "rebalance_count": 24
+        }
+      },
+      "test": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2020-12-31",
+        "effective_end": "2026-04-30",
+        "first_trade_date": "2020-12-31",
+        "metrics": {
+          "n_days": 1289,
+          "cumulative_return": 0.629625,
+          "annual_return": 0.100179,
+          "annual_volatility": 0.179736,
+          "sharpe": 0.621318,
+          "max_drawdown": 0.204915,
+          "calmar": 0.488879,
+          "annual_turnover": 3.429505,
+          "monthly_win_rate": 0.53125,
+          "quarterly_win_rate": 0.590909,
+          "semiannual_win_rate": 0.727273,
+          "annual_win_rate": 0.666667,
+          "rebalance_count": 62
+        }
+      },
+      "retained": false,
+      "selection_rule": "candidate patches are applied to the current validation champion; retained only if validation Sharpe improves; test is not used for selection"
+    },
+    {
+      "iteration": 14,
+      "version": "v0.2.5",
+      "note": "lower single-name cap",
+      "mutation": {
+        "strategy.max_weight_per_stock": 0.04
+      },
+      "valid": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2018-12-28",
+        "effective_end": "2020-12-31",
+        "first_trade_date": "2018-12-28",
+        "metrics": {
+          "n_days": 487,
+          "cumulative_return": 0.501841,
+          "annual_return": 0.234226,
+          "annual_volatility": 0.228165,
+          "sharpe": 1.037351,
+          "max_drawdown": 0.172233,
+          "calmar": 1.359939,
+          "annual_turnover": 3.488627,
+          "monthly_win_rate": 0.458333,
+          "quarterly_win_rate": 0.625,
+          "semiannual_win_rate": 0.75,
+          "annual_win_rate": 1.0,
+          "rebalance_count": 24
+        }
+      },
+      "test": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2020-12-31",
+        "effective_end": "2026-04-30",
+        "first_trade_date": "2020-12-31",
+        "metrics": {
+          "n_days": 1289,
+          "cumulative_return": 0.556442,
+          "annual_return": 0.09034,
+          "annual_volatility": 0.185273,
+          "sharpe": 0.559703,
+          "max_drawdown": 0.242794,
+          "calmar": 0.372087,
+          "annual_turnover": 3.06567,
+          "monthly_win_rate": 0.484375,
+          "quarterly_win_rate": 0.681818,
+          "semiannual_win_rate": 0.727273,
+          "annual_win_rate": 0.833333,
+          "rebalance_count": 62
+        }
+      },
+      "retained": true,
+      "selection_rule": "candidate patches are applied to the current validation champion; retained only if validation Sharpe improves; test is not used for selection"
+    },
+    {
+      "iteration": 15,
+      "version": "v0.2.6",
+      "note": "higher single-name cap",
+      "mutation": {
+        "strategy.max_weight_per_stock": 0.06
+      },
+      "valid": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2018-12-28",
+        "effective_end": "2020-12-31",
+        "first_trade_date": "2018-12-28",
+        "metrics": {
+          "n_days": 487,
+          "cumulative_return": 0.487839,
+          "annual_return": 0.228258,
+          "annual_volatility": 0.226116,
+          "sharpe": 1.023246,
+          "max_drawdown": 0.171501,
+          "calmar": 1.330945,
+          "annual_turnover": 3.522956,
+          "monthly_win_rate": 0.458333,
+          "quarterly_win_rate": 0.625,
+          "semiannual_win_rate": 0.75,
+          "annual_win_rate": 1.0,
+          "rebalance_count": 24
+        }
+      },
+      "test": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2020-12-31",
+        "effective_end": "2026-04-30",
+        "first_trade_date": "2020-12-31",
+        "metrics": {
+          "n_days": 1289,
+          "cumulative_return": 0.551041,
+          "annual_return": 0.0896,
+          "annual_volatility": 0.182662,
+          "sharpe": 0.561337,
+          "max_drawdown": 0.243852,
+          "calmar": 0.367434,
+          "annual_turnover": 3.189517,
+          "monthly_win_rate": 0.484375,
+          "quarterly_win_rate": 0.636364,
+          "semiannual_win_rate": 0.727273,
+          "annual_win_rate": 0.833333,
+          "rebalance_count": 62
+        }
+      },
+      "retained": false,
+      "selection_rule": "candidate patches are applied to the current validation champion; retained only if validation Sharpe improves; test is not used for selection"
+    },
+    {
+      "iteration": 16,
+      "version": "v0.2.7",
+      "note": "more concentrated portfolio",
+      "mutation": {
+        "strategy.hold_n": 25,
+        "strategy.buffer_n": 40
+      },
+      "valid": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2018-12-28",
+        "effective_end": "2020-12-31",
+        "first_trade_date": "2018-12-28",
+        "metrics": {
+          "n_days": 487,
+          "cumulative_return": 0.396382,
+          "annual_return": 0.188592,
+          "annual_volatility": 0.232557,
+          "sharpe": 0.85996,
+          "max_drawdown": 0.177462,
+          "calmar": 1.06272,
+          "annual_turnover": 3.208214,
+          "monthly_win_rate": 0.458333,
+          "quarterly_win_rate": 0.625,
+          "semiannual_win_rate": 0.75,
+          "annual_win_rate": 1.0,
+          "rebalance_count": 24
+        }
+      },
+      "test": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2020-12-31",
+        "effective_end": "2026-04-30",
+        "first_trade_date": "2020-12-31",
+        "metrics": {
+          "n_days": 1289,
+          "cumulative_return": 0.535157,
+          "annual_return": 0.087409,
+          "annual_volatility": 0.189472,
+          "sharpe": 0.537251,
+          "max_drawdown": 0.26544,
+          "calmar": 0.329298,
+          "annual_turnover": 2.783926,
+          "monthly_win_rate": 0.515625,
+          "quarterly_win_rate": 0.590909,
+          "semiannual_win_rate": 0.636364,
+          "annual_win_rate": 0.666667,
+          "rebalance_count": 62
+        }
+      },
+      "retained": false,
+      "selection_rule": "candidate patches are applied to the current validation champion; retained only if validation Sharpe improves; test is not used for selection"
+    },
+    {
+      "iteration": 17,
+      "version": "v0.2.8",
+      "note": "more diversified portfolio",
+      "mutation": {
+        "strategy.hold_n": 35,
+        "strategy.buffer_n": 50
+      },
+      "valid": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2018-12-28",
+        "effective_end": "2020-12-31",
+        "first_trade_date": "2018-12-28",
+        "metrics": {
+          "n_days": 487,
+          "cumulative_return": 0.472583,
+          "annual_return": 0.221725,
+          "annual_volatility": 0.226918,
+          "sharpe": 0.996727,
+          "max_drawdown": 0.173073,
+          "calmar": 1.281112,
+          "annual_turnover": 3.452363,
+          "monthly_win_rate": 0.458333,
+          "quarterly_win_rate": 0.625,
+          "semiannual_win_rate": 0.75,
+          "annual_win_rate": 1.0,
+          "rebalance_count": 24
+        }
+      },
+      "test": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2020-12-31",
+        "effective_end": "2026-04-30",
+        "first_trade_date": "2020-12-31",
+        "metrics": {
+          "n_days": 1289,
+          "cumulative_return": 0.568767,
+          "annual_return": 0.092023,
+          "annual_volatility": 0.184123,
+          "sharpe": 0.5704,
+          "max_drawdown": 0.23828,
+          "calmar": 0.386197,
+          "annual_turnover": 3.222053,
+          "monthly_win_rate": 0.5,
+          "quarterly_win_rate": 0.636364,
+          "semiannual_win_rate": 0.727273,
+          "annual_win_rate": 0.666667,
+          "rebalance_count": 62
+        }
+      },
+      "retained": false,
+      "selection_rule": "candidate patches are applied to the current validation champion; retained only if validation Sharpe improves; test is not used for selection"
+    },
+    {
+      "iteration": 18,
+      "version": "v0.2.9",
+      "note": "wider retention buffer",
+      "mutation": {
+        "strategy.buffer_n": 60
+      },
+      "valid": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2018-12-28",
+        "effective_end": "2020-12-31",
+        "first_trade_date": "2018-12-28",
+        "metrics": {
+          "n_days": 487,
+          "cumulative_return": 0.456635,
+          "annual_return": 0.214861,
+          "annual_volatility": 0.230875,
+          "sharpe": 0.959334,
+          "max_drawdown": 0.185906,
+          "calmar": 1.155751,
+          "annual_turnover": 3.157389,
+          "monthly_win_rate": 0.458333,
+          "quarterly_win_rate": 0.625,
+          "semiannual_win_rate": 0.75,
+          "annual_win_rate": 1.0,
+          "rebalance_count": 24
+        }
+      },
+      "test": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2020-12-31",
+        "effective_end": "2026-04-30",
+        "first_trade_date": "2020-12-31",
+        "metrics": {
+          "n_days": 1289,
+          "cumulative_return": 0.515339,
+          "annual_return": 0.08465,
+          "annual_volatility": 0.187358,
+          "sharpe": 0.527616,
+          "max_drawdown": 0.25354,
+          "calmar": 0.333873,
+          "annual_turnover": 2.556087,
+          "monthly_win_rate": 0.4375,
+          "quarterly_win_rate": 0.636364,
+          "semiannual_win_rate": 0.636364,
+          "annual_win_rate": 0.666667,
+          "rebalance_count": 62
+        }
+      },
+      "retained": false,
+      "selection_rule": "candidate patches are applied to the current validation champion; retained only if validation Sharpe improves; test is not used for selection"
+    },
+    {
+      "iteration": 19,
+      "version": "v0.2.10",
+      "note": "lower turnover cadence",
+      "mutation": {
+        "strategy.rebalance_days": 42
+      },
+      "valid": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2018-12-28",
+        "effective_end": "2020-12-31",
+        "first_trade_date": "2018-12-28",
+        "metrics": {
+          "n_days": 487,
+          "cumulative_return": 0.462838,
+          "annual_return": 0.217535,
+          "annual_volatility": 0.224375,
+          "sharpe": 0.990297,
+          "max_drawdown": 0.213076,
+          "calmar": 1.020928,
+          "annual_turnover": 2.400759,
+          "monthly_win_rate": 0.458333,
+          "quarterly_win_rate": 0.625,
+          "semiannual_win_rate": 0.75,
+          "annual_win_rate": 1.0,
+          "rebalance_count": 12
+        }
+      },
+      "test": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2020-12-31",
+        "effective_end": "2026-04-30",
+        "first_trade_date": "2020-12-31",
+        "metrics": {
+          "n_days": 1289,
+          "cumulative_return": 0.552832,
+          "annual_return": 0.089845,
+          "annual_volatility": 0.187188,
+          "sharpe": 0.553419,
+          "max_drawdown": 0.237349,
+          "calmar": 0.378538,
+          "annual_turnover": 2.090253,
+          "monthly_win_rate": 0.5,
+          "quarterly_win_rate": 0.636364,
+          "semiannual_win_rate": 0.727273,
+          "annual_win_rate": 0.666667,
+          "rebalance_count": 31
+        }
+      },
+      "retained": false,
+      "selection_rule": "candidate patches are applied to the current validation champion; retained only if validation Sharpe improves; test is not used for selection"
+    },
+    {
+      "iteration": 20,
+      "version": "v0.2.11",
+      "note": "higher turnover cadence",
+      "mutation": {
+        "strategy.rebalance_days": 10
+      },
+      "valid": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2018-12-28",
+        "effective_end": "2020-12-31",
+        "first_trade_date": "2018-12-28",
+        "metrics": {
+          "n_days": 487,
+          "cumulative_return": 0.398689,
+          "annual_return": 0.189608,
+          "annual_volatility": 0.226689,
+          "sharpe": 0.87999,
+          "max_drawdown": 0.190798,
+          "calmar": 0.993764,
+          "annual_turnover": 4.614015,
+          "monthly_win_rate": 0.458333,
+          "quarterly_win_rate": 0.5,
+          "semiannual_win_rate": 0.75,
+          "annual_win_rate": 1.0,
+          "rebalance_count": 49
+        }
+      },
+      "test": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2020-12-31",
+        "effective_end": "2026-04-30",
+        "first_trade_date": "2020-12-31",
+        "metrics": {
+          "n_days": 1289,
+          "cumulative_return": 0.705296,
+          "annual_return": 0.109985,
+          "annual_volatility": 0.183831,
+          "sharpe": 0.659806,
+          "max_drawdown": 0.180434,
+          "calmar": 0.609555,
+          "annual_turnover": 4.091395,
+          "monthly_win_rate": 0.484375,
+          "quarterly_win_rate": 0.681818,
+          "semiannual_win_rate": 0.636364,
+          "annual_win_rate": 0.666667,
+          "rebalance_count": 129
+        }
+      },
+      "retained": false,
+      "selection_rule": "candidate patches are applied to the current validation champion; retained only if validation Sharpe improves; test is not used for selection"
+    },
+    {
+      "iteration": 21,
+      "version": "v0.2.12",
+      "note": "shorter risk lookback",
+      "mutation": {
+        "strategy.vol_lookback_days": 120
+      },
+      "valid": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2018-12-28",
+        "effective_end": "2020-12-31",
+        "first_trade_date": "2018-12-28",
+        "metrics": {
+          "n_days": 487,
+          "cumulative_return": 0.479304,
+          "annual_return": 0.224607,
+          "annual_volatility": 0.228793,
+          "sharpe": 1.000876,
+          "max_drawdown": 0.181984,
+          "calmar": 1.234212,
+          "annual_turnover": 3.516433,
+          "monthly_win_rate": 0.458333,
+          "quarterly_win_rate": 0.625,
+          "semiannual_win_rate": 0.75,
+          "annual_win_rate": 1.0,
+          "rebalance_count": 24
+        }
+      },
+      "test": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2020-12-31",
+        "effective_end": "2026-04-30",
+        "first_trade_date": "2020-12-31",
+        "metrics": {
+          "n_days": 1289,
+          "cumulative_return": 0.463098,
+          "annual_return": 0.077236,
+          "annual_volatility": 0.183063,
+          "sharpe": 0.49813,
+          "max_drawdown": 0.272087,
+          "calmar": 0.283866,
+          "annual_turnover": 3.228828,
+          "monthly_win_rate": 0.484375,
+          "quarterly_win_rate": 0.545455,
+          "semiannual_win_rate": 0.727273,
+          "annual_win_rate": 0.833333,
+          "rebalance_count": 62
+        }
+      },
+      "retained": false,
+      "selection_rule": "candidate patches are applied to the current validation champion; retained only if validation Sharpe improves; test is not used for selection"
+    },
+    {
+      "iteration": 22,
+      "version": "v0.2.13",
+      "note": "longer risk lookback",
+      "mutation": {
+        "strategy.vol_lookback_days": 500
+      },
+      "valid": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2018-12-28",
+        "effective_end": "2020-12-31",
+        "first_trade_date": "2018-12-28",
+        "metrics": {
+          "n_days": 487,
+          "cumulative_return": 0.442636,
+          "annual_return": 0.208805,
+          "annual_volatility": 0.229294,
+          "sharpe": 0.942549,
+          "max_drawdown": 0.189606,
+          "calmar": 1.101257,
+          "annual_turnover": 3.344094,
+          "monthly_win_rate": 0.458333,
+          "quarterly_win_rate": 0.5,
+          "semiannual_win_rate": 1.0,
+          "annual_win_rate": 1.0,
+          "rebalance_count": 24
+        }
+      },
+      "test": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2020-12-31",
+        "effective_end": "2026-04-30",
+        "first_trade_date": "2020-12-31",
+        "metrics": {
+          "n_days": 1289,
+          "cumulative_return": 0.39407,
+          "annual_return": 0.067106,
+          "annual_volatility": 0.189932,
+          "sharpe": 0.43717,
+          "max_drawdown": 0.295931,
+          "calmar": 0.226764,
+          "annual_turnover": 3.008563,
+          "monthly_win_rate": 0.484375,
+          "quarterly_win_rate": 0.5,
+          "semiannual_win_rate": 0.636364,
+          "annual_win_rate": 0.666667,
+          "rebalance_count": 62
+        }
+      },
+      "retained": false,
+      "selection_rule": "candidate patches are applied to the current validation champion; retained only if validation Sharpe improves; test is not used for selection"
+    },
+    {
+      "iteration": 23,
+      "version": "v0.2.14",
+      "note": "looser value plus dividend-defense tilt",
+      "mutation": {
+        "strategy.value_residual_keep_quantile": 0.25,
+        "weight.leader": 0.3,
+        "weight.dividend_defense": 0.42,
+        "weight.growth_stability": 0.28
+      },
+      "valid": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2018-12-28",
+        "effective_end": "2020-12-31",
+        "first_trade_date": "2018-12-28",
+        "metrics": {
+          "n_days": 487,
+          "cumulative_return": 0.400758,
+          "annual_return": 0.190518,
+          "annual_volatility": 0.226973,
+          "sharpe": 0.882626,
+          "max_drawdown": 0.184294,
+          "calmar": 1.033774,
+          "annual_turnover": 3.15989,
+          "monthly_win_rate": 0.458333,
+          "quarterly_win_rate": 0.625,
+          "semiannual_win_rate": 0.75,
+          "annual_win_rate": 1.0,
+          "rebalance_count": 24
+        }
+      },
+      "test": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2020-12-31",
+        "effective_end": "2026-04-30",
+        "first_trade_date": "2020-12-31",
+        "metrics": {
+          "n_days": 1289,
+          "cumulative_return": 0.584279,
+          "annual_return": 0.094126,
+          "annual_volatility": 0.18726,
+          "sharpe": 0.57426,
+          "max_drawdown": 0.231755,
+          "calmar": 0.406143,
+          "annual_turnover": 2.799563,
+          "monthly_win_rate": 0.515625,
+          "quarterly_win_rate": 0.636364,
+          "semiannual_win_rate": 0.636364,
+          "annual_win_rate": 0.666667,
+          "rebalance_count": 62
+        }
+      },
+      "retained": false,
+      "selection_rule": "candidate patches are applied to the current validation champion; retained only if validation Sharpe improves; test is not used for selection"
+    },
+    {
+      "iteration": 24,
+      "version": "v0.2.15",
+      "note": "quality tilt plus higher liquidity floor",
+      "mutation": {
+        "strategy.adv_quantile_floor": 0.45,
+        "weight.leader": 0.42,
+        "weight.dividend_defense": 0.32,
+        "weight.growth_stability": 0.26
+      },
+      "valid": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2018-12-28",
+        "effective_end": "2020-12-31",
+        "first_trade_date": "2018-12-28",
+        "metrics": {
+          "n_days": 487,
+          "cumulative_return": 0.488841,
+          "annual_return": 0.228686,
+          "annual_volatility": 0.232675,
+          "sharpe": 1.002129,
+          "max_drawdown": 0.186151,
+          "calmar": 1.228502,
+          "annual_turnover": 3.969901,
+          "monthly_win_rate": 0.5,
+          "quarterly_win_rate": 0.5,
+          "semiannual_win_rate": 1.0,
+          "annual_win_rate": 1.0,
+          "rebalance_count": 24
+        }
+      },
+      "test": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2020-12-31",
+        "effective_end": "2026-04-30",
+        "first_trade_date": "2020-12-31",
+        "metrics": {
+          "n_days": 1289,
+          "cumulative_return": 0.503138,
+          "annual_return": 0.082937,
+          "annual_volatility": 0.192003,
+          "sharpe": 0.511287,
+          "max_drawdown": 0.315344,
+          "calmar": 0.263006,
+          "annual_turnover": 3.163053,
+          "monthly_win_rate": 0.515625,
+          "quarterly_win_rate": 0.636364,
+          "semiannual_win_rate": 0.636364,
+          "annual_win_rate": 0.666667,
+          "rebalance_count": 62
+        }
+      },
+      "retained": false,
+      "selection_rule": "candidate patches are applied to the current validation champion; retained only if validation Sharpe improves; test is not used for selection"
+    },
+    {
+      "iteration": 25,
+      "version": "v0.2.16",
+      "note": "growth tilt plus higher PE ceiling",
+      "mutation": {
+        "strategy.max_pe_ttm": 50.0,
+        "weight.leader": 0.28,
+        "weight.dividend_defense": 0.3,
+        "weight.growth_stability": 0.42
+      },
+      "valid": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2018-12-28",
+        "effective_end": "2020-12-31",
+        "first_trade_date": "2018-12-28",
+        "metrics": {
+          "n_days": 487,
+          "cumulative_return": 0.384904,
+          "annual_return": 0.183527,
+          "annual_volatility": 0.223296,
+          "sharpe": 0.86685,
+          "max_drawdown": 0.17751,
+          "calmar": 1.033895,
+          "annual_turnover": 3.482242,
+          "monthly_win_rate": 0.458333,
+          "quarterly_win_rate": 0.625,
+          "semiannual_win_rate": 0.75,
+          "annual_win_rate": 1.0,
+          "rebalance_count": 24
+        }
+      },
+      "test": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2020-12-31",
+        "effective_end": "2026-04-30",
+        "first_trade_date": "2020-12-31",
+        "metrics": {
+          "n_days": 1289,
+          "cumulative_return": 0.506145,
+          "annual_return": 0.083361,
+          "annual_volatility": 0.18276,
+          "sharpe": 0.529741,
+          "max_drawdown": 0.228399,
+          "calmar": 0.364978,
+          "annual_turnover": 3.292502,
+          "monthly_win_rate": 0.53125,
+          "quarterly_win_rate": 0.681818,
+          "semiannual_win_rate": 0.636364,
+          "annual_win_rate": 0.666667,
+          "rebalance_count": 62
+        }
+      },
+      "retained": false,
+      "selection_rule": "candidate patches are applied to the current validation champion; retained only if validation Sharpe improves; test is not used for selection"
+    },
+    {
+      "iteration": 26,
+      "version": "v0.2.17",
+      "note": "positive ROE floor",
+      "mutation": {
+        "strategy.min_roe": 3.0
+      },
+      "valid": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2018-12-28",
+        "effective_end": "2020-12-31",
+        "first_trade_date": "2018-12-28",
+        "metrics": {
+          "n_days": 487,
+          "cumulative_return": 0.509832,
+          "annual_return": 0.23762,
+          "annual_volatility": 0.229089,
+          "sharpe": 1.046073,
+          "max_drawdown": 0.180679,
+          "calmar": 1.315147,
+          "annual_turnover": 3.85165,
+          "monthly_win_rate": 0.416667,
+          "quarterly_win_rate": 0.5,
+          "semiannual_win_rate": 0.75,
+          "annual_win_rate": 1.0,
+          "rebalance_count": 24
+        }
+      },
+      "test": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2020-12-31",
+        "effective_end": "2026-04-30",
+        "first_trade_date": "2020-12-31",
+        "metrics": {
+          "n_days": 1289,
+          "cumulative_return": 0.524646,
+          "annual_return": 0.085949,
+          "annual_volatility": 0.185732,
+          "sharpe": 0.537114,
+          "max_drawdown": 0.284147,
+          "calmar": 0.302483,
+          "annual_turnover": 3.058419,
+          "monthly_win_rate": 0.5,
+          "quarterly_win_rate": 0.681818,
+          "semiannual_win_rate": 0.727273,
+          "annual_win_rate": 0.666667,
+          "rebalance_count": 62
+        }
+      },
+      "retained": true,
+      "selection_rule": "candidate patches are applied to the current validation champion; retained only if validation Sharpe improves; test is not used for selection"
+    },
+    {
+      "iteration": 27,
+      "version": "v0.2.18",
+      "note": "stricter ROE floor",
+      "mutation": {
+        "strategy.min_roe": 5.0
+      },
+      "valid": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2018-12-28",
+        "effective_end": "2020-12-31",
+        "first_trade_date": "2018-12-28",
+        "metrics": {
+          "n_days": 487,
+          "cumulative_return": 0.399874,
+          "annual_return": 0.19013,
+          "annual_volatility": 0.241985,
+          "sharpe": 0.841021,
+          "max_drawdown": 0.216678,
+          "calmar": 0.877475,
+          "annual_turnover": 4.445114,
+          "monthly_win_rate": 0.458333,
+          "quarterly_win_rate": 0.5,
+          "semiannual_win_rate": 0.75,
+          "annual_win_rate": 1.0,
+          "rebalance_count": 24
+        }
+      },
+      "test": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2020-12-31",
+        "effective_end": "2026-04-30",
+        "first_trade_date": "2020-12-31",
+        "metrics": {
+          "n_days": 1289,
+          "cumulative_return": 0.54077,
+          "annual_return": 0.088185,
+          "annual_volatility": 0.202052,
+          "sharpe": 0.519597,
+          "max_drawdown": 0.286717,
+          "calmar": 0.307568,
+          "annual_turnover": 3.670797,
+          "monthly_win_rate": 0.515625,
+          "quarterly_win_rate": 0.545455,
+          "semiannual_win_rate": 0.545455,
+          "annual_win_rate": 0.666667,
+          "rebalance_count": 62
+        }
+      },
+      "retained": false,
+      "selection_rule": "candidate patches are applied to the current validation champion; retained only if validation Sharpe improves; test is not used for selection"
+    },
+    {
+      "iteration": 28,
+      "version": "v0.2.19",
+      "note": "looser fallback residual pool",
+      "mutation": {
+        "strategy.fallback_value_residual_keep_quantile": 0.65
+      },
+      "valid": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2018-12-28",
+        "effective_end": "2020-12-31",
+        "first_trade_date": "2018-12-28",
+        "metrics": {
+          "n_days": 487,
+          "cumulative_return": 0.464986,
+          "annual_return": 0.21846,
+          "annual_volatility": 0.22891,
+          "sharpe": 0.978429,
+          "max_drawdown": 0.180679,
+          "calmar": 1.209102,
+          "annual_turnover": 3.896176,
+          "monthly_win_rate": 0.416667,
+          "quarterly_win_rate": 0.5,
+          "semiannual_win_rate": 0.75,
+          "annual_win_rate": 1.0,
+          "rebalance_count": 24
+        }
+      },
+      "test": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2020-12-31",
+        "effective_end": "2026-04-30",
+        "first_trade_date": "2020-12-31",
+        "metrics": {
+          "n_days": 1289,
+          "cumulative_return": 0.524646,
+          "annual_return": 0.085949,
+          "annual_volatility": 0.185732,
+          "sharpe": 0.537114,
+          "max_drawdown": 0.284147,
+          "calmar": 0.302483,
+          "annual_turnover": 3.058419,
+          "monthly_win_rate": 0.5,
+          "quarterly_win_rate": 0.681818,
+          "semiannual_win_rate": 0.727273,
+          "annual_win_rate": 0.666667,
+          "rebalance_count": 62
+        }
+      },
+      "retained": false,
+      "selection_rule": "candidate patches are applied to the current validation champion; retained only if validation Sharpe improves; test is not used for selection"
+    },
+    {
+      "iteration": 29,
+      "version": "v0.2.20",
+      "note": "moderate liquidity and market-cap floors",
+      "mutation": {
+        "strategy.adv_quantile_floor": 0.35,
+        "strategy.market_cap_quantile_floor": 0.3
+      },
+      "valid": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2018-12-28",
+        "effective_end": "2020-12-31",
+        "first_trade_date": "2018-12-28",
+        "metrics": {
+          "n_days": 487,
+          "cumulative_return": 0.529651,
+          "annual_return": 0.246,
+          "annual_volatility": 0.223107,
+          "sharpe": 1.098218,
+          "max_drawdown": 0.180039,
+          "calmar": 1.366372,
+          "annual_turnover": 3.412871,
+          "monthly_win_rate": 0.416667,
+          "quarterly_win_rate": 0.625,
+          "semiannual_win_rate": 0.75,
+          "annual_win_rate": 1.0,
+          "rebalance_count": 24
+        }
+      },
+      "test": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2020-12-31",
+        "effective_end": "2026-04-30",
+        "first_trade_date": "2020-12-31",
+        "metrics": {
+          "n_days": 1289,
+          "cumulative_return": 0.872636,
+          "annual_return": 0.130485,
+          "annual_volatility": 0.185962,
+          "sharpe": 0.752879,
+          "max_drawdown": 0.242439,
+          "calmar": 0.538218,
+          "annual_turnover": 2.911721,
+          "monthly_win_rate": 0.609375,
+          "quarterly_win_rate": 0.636364,
+          "semiannual_win_rate": 0.727273,
+          "annual_win_rate": 0.833333,
+          "rebalance_count": 62
+        }
+      },
+      "retained": true,
+      "selection_rule": "candidate patches are applied to the current validation champion; retained only if validation Sharpe improves; test is not used for selection"
+    },
+    {
+      "iteration": 30,
+      "version": "v0.2.21",
+      "note": "defensive retention profile",
+      "mutation": {
+        "strategy.buffer_n": 60,
+        "strategy.max_weight_per_stock": 0.04,
+        "weight.leader": 0.3,
+        "weight.dividend_defense": 0.45,
+        "weight.growth_stability": 0.25
+      },
+      "valid": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2018-12-28",
+        "effective_end": "2020-12-31",
+        "first_trade_date": "2018-12-28",
+        "metrics": {
+          "n_days": 487,
+          "cumulative_return": 0.526549,
+          "annual_return": 0.244692,
+          "annual_volatility": 0.221737,
+          "sharpe": 1.098898,
+          "max_drawdown": 0.189974,
+          "calmar": 1.28803,
+          "annual_turnover": 3.058895,
+          "monthly_win_rate": 0.416667,
+          "quarterly_win_rate": 0.625,
+          "semiannual_win_rate": 0.75,
+          "annual_win_rate": 1.0,
+          "rebalance_count": 24
+        }
+      },
+      "test": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2020-12-31",
+        "effective_end": "2026-04-30",
+        "first_trade_date": "2020-12-31",
+        "metrics": {
+          "n_days": 1289,
+          "cumulative_return": 0.793057,
+          "annual_return": 0.120928,
+          "annual_volatility": 0.186466,
+          "sharpe": 0.705878,
+          "max_drawdown": 0.226461,
+          "calmar": 0.533992,
+          "annual_turnover": 2.443166,
+          "monthly_win_rate": 0.578125,
+          "quarterly_win_rate": 0.590909,
+          "semiannual_win_rate": 0.818182,
+          "annual_win_rate": 0.666667,
+          "rebalance_count": 62
+        }
+      },
+      "retained": true,
+      "selection_rule": "candidate patches are applied to the current validation champion; retained only if validation Sharpe improves; test is not used for selection"
+    },
+    {
+      "iteration": 31,
+      "version": "v0.2.22",
+      "note": "quality value profile",
+      "mutation": {
+        "strategy.value_residual_keep_quantile": 0.25,
+        "weight.leader": 0.4,
+        "weight.dividend_defense": 0.35,
+        "weight.growth_stability": 0.25
+      },
+      "valid": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2018-12-28",
+        "effective_end": "2020-12-31",
+        "first_trade_date": "2018-12-28",
+        "metrics": {
+          "n_days": 487,
+          "cumulative_return": 0.486337,
+          "annual_return": 0.227616,
+          "annual_volatility": 0.224464,
+          "sharpe": 1.02672,
+          "max_drawdown": 0.212015,
+          "calmar": 1.073585,
+          "annual_turnover": 3.055544,
+          "monthly_win_rate": 0.458333,
+          "quarterly_win_rate": 0.625,
+          "semiannual_win_rate": 0.75,
+          "annual_win_rate": 1.0,
+          "rebalance_count": 24
+        }
+      },
+      "test": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2020-12-31",
+        "effective_end": "2026-04-30",
+        "first_trade_date": "2020-12-31",
+        "metrics": {
+          "n_days": 1289,
+          "cumulative_return": 0.692597,
+          "annual_return": 0.108364,
+          "annual_volatility": 0.190291,
+          "sharpe": 0.636141,
+          "max_drawdown": 0.261235,
+          "calmar": 0.414813,
+          "annual_turnover": 2.369194,
+          "monthly_win_rate": 0.484375,
+          "quarterly_win_rate": 0.590909,
+          "semiannual_win_rate": 0.727273,
+          "annual_win_rate": 0.666667,
+          "rebalance_count": 62
+        }
+      },
+      "retained": false,
+      "selection_rule": "candidate patches are applied to the current validation champion; retained only if validation Sharpe improves; test is not used for selection"
+    },
+    {
+      "iteration": 32,
+      "version": "v0.2.23",
+      "note": "dividend liquidity profile",
+      "mutation": {
+        "strategy.adv_quantile_floor": 0.45,
+        "weight.leader": 0.3,
+        "weight.dividend_defense": 0.45,
+        "weight.growth_stability": 0.25
+      },
+      "valid": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2018-12-28",
+        "effective_end": "2020-12-31",
+        "first_trade_date": "2018-12-28",
+        "metrics": {
+          "n_days": 487,
+          "cumulative_return": 0.502395,
+          "annual_return": 0.234462,
+          "annual_volatility": 0.230914,
+          "sharpe": 1.028654,
+          "max_drawdown": 0.212855,
+          "calmar": 1.10151,
+          "annual_turnover": 3.910682,
+          "monthly_win_rate": 0.458333,
+          "quarterly_win_rate": 0.625,
+          "semiannual_win_rate": 0.75,
+          "annual_win_rate": 1.0,
+          "rebalance_count": 24
+        }
+      },
+      "test": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2020-12-31",
+        "effective_end": "2026-04-30",
+        "first_trade_date": "2020-12-31",
+        "metrics": {
+          "n_days": 1289,
+          "cumulative_return": 0.510591,
+          "annual_return": 0.083985,
+          "annual_volatility": 0.193703,
+          "sharpe": 0.513519,
+          "max_drawdown": 0.300147,
+          "calmar": 0.279813,
+          "annual_turnover": 2.965892,
+          "monthly_win_rate": 0.46875,
+          "quarterly_win_rate": 0.636364,
+          "semiannual_win_rate": 0.545455,
+          "annual_win_rate": 0.666667,
+          "rebalance_count": 62
+        }
+      },
+      "retained": false,
+      "selection_rule": "candidate patches are applied to the current validation champion; retained only if validation Sharpe improves; test is not used for selection"
+    },
+    {
+      "iteration": 33,
+      "version": "v0.2.24",
+      "note": "lower drawdown retention profile",
+      "mutation": {
+        "strategy.hold_n": 30,
+        "strategy.buffer_n": 60,
+        "strategy.max_weight_per_stock": 0.04,
+        "strategy.rebalance_days": 21
+      },
+      "valid": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2018-12-28",
+        "effective_end": "2020-12-31",
+        "first_trade_date": "2018-12-28",
+        "metrics": {
+          "n_days": 487,
+          "cumulative_return": 0.526549,
+          "annual_return": 0.244692,
+          "annual_volatility": 0.221737,
+          "sharpe": 1.098898,
+          "max_drawdown": 0.189974,
+          "calmar": 1.28803,
+          "annual_turnover": 3.058895,
+          "monthly_win_rate": 0.416667,
+          "quarterly_win_rate": 0.625,
+          "semiannual_win_rate": 0.75,
+          "annual_win_rate": 1.0,
+          "rebalance_count": 24
+        }
+      },
+      "test": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2020-12-31",
+        "effective_end": "2026-04-30",
+        "first_trade_date": "2020-12-31",
+        "metrics": {
+          "n_days": 1289,
+          "cumulative_return": 0.793057,
+          "annual_return": 0.120928,
+          "annual_volatility": 0.186466,
+          "sharpe": 0.705878,
+          "max_drawdown": 0.226461,
+          "calmar": 0.533992,
+          "annual_turnover": 2.443166,
+          "monthly_win_rate": 0.578125,
+          "quarterly_win_rate": 0.590909,
+          "semiannual_win_rate": 0.818182,
+          "annual_win_rate": 0.666667,
+          "rebalance_count": 62
+        }
+      },
+      "retained": false,
+      "selection_rule": "candidate patches are applied to the current validation champion; retained only if validation Sharpe improves; test is not used for selection"
+    },
+    {
+      "iteration": 34,
+      "version": "v0.2.25",
+      "note": "high-quality large-cap profile",
+      "mutation": {
+        "strategy.market_cap_quantile_floor": 0.45,
+        "strategy.min_roe": 5.0,
+        "weight.leader": 0.42,
+        "weight.dividend_defense": 0.38,
+        "weight.growth_stability": 0.2
+      },
+      "valid": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2018-12-28",
+        "effective_end": "2020-12-31",
+        "first_trade_date": "2018-12-28",
+        "metrics": {
+          "n_days": 487,
+          "cumulative_return": 0.528517,
+          "annual_return": 0.245522,
+          "annual_volatility": 0.232985,
+          "sharpe": 1.05966,
+          "max_drawdown": 0.180277,
+          "calmar": 1.361914,
+          "annual_turnover": 3.611306,
+          "monthly_win_rate": 0.458333,
+          "quarterly_win_rate": 0.625,
+          "semiannual_win_rate": 1.0,
+          "annual_win_rate": 1.0,
+          "rebalance_count": 24
+        }
+      },
+      "test": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2020-12-31",
+        "effective_end": "2026-04-30",
+        "first_trade_date": "2020-12-31",
+        "metrics": {
+          "n_days": 1289,
+          "cumulative_return": 0.423541,
+          "annual_return": 0.07148,
+          "annual_volatility": 0.197913,
+          "sharpe": 0.448095,
+          "max_drawdown": 0.305919,
+          "calmar": 0.233655,
+          "annual_turnover": 3.169972,
+          "monthly_win_rate": 0.546875,
+          "quarterly_win_rate": 0.590909,
+          "semiannual_win_rate": 0.545455,
+          "annual_win_rate": 0.833333,
+          "rebalance_count": 62
+        }
+      },
+      "retained": false,
+      "selection_rule": "candidate patches are applied to the current validation champion; retained only if validation Sharpe improves; test is not used for selection"
+    },
+    {
+      "iteration": 35,
+      "version": "v0.2.27",
+      "note": "public-report-aligned final candidate",
+      "mutation": {
+        "strategy.hold_n": 30,
+        "strategy.buffer_n": 45,
+        "strategy.max_weight_per_stock": 0.05,
+        "strategy.value_residual_keep_quantile": 0.25,
+        "strategy.adv_quantile_floor": 0.4,
+        "strategy.market_cap_quantile_floor": 0.35,
+        "weight.leader": 0.35,
+        "weight.dividend_defense": 0.4,
+        "weight.growth_stability": 0.25
+      },
+      "valid": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2018-12-28",
+        "effective_end": "2020-12-31",
+        "first_trade_date": "2018-12-28",
+        "metrics": {
+          "n_days": 487,
+          "cumulative_return": 0.591731,
+          "annual_return": 0.271915,
+          "annual_volatility": 0.228357,
+          "sharpe": 1.168496,
+          "max_drawdown": 0.180964,
+          "calmar": 1.502594,
+          "annual_turnover": 3.699165,
+          "monthly_win_rate": 0.458333,
+          "quarterly_win_rate": 0.625,
+          "semiannual_win_rate": 1.0,
+          "annual_win_rate": 1.0,
+          "rebalance_count": 24
+        }
+      },
+      "test": {
+        "status": "ok",
+        "coverage": "full",
+        "effective_start": "2020-12-31",
+        "effective_end": "2026-04-30",
+        "first_trade_date": "2020-12-31",
+        "metrics": {
+          "n_days": 1289,
+          "cumulative_return": 0.414179,
+          "annual_return": 0.070098,
+          "annual_volatility": 0.185911,
+          "sharpe": 0.457602,
+          "max_drawdown": 0.308654,
+          "calmar": 0.22711,
+          "annual_turnover": 2.987888,
+          "monthly_win_rate": 0.421875,
+          "quarterly_win_rate": 0.545455,
+          "semiannual_win_rate": 0.727273,
+          "annual_win_rate": 0.666667,
+          "rebalance_count": 62
+        }
+      },
+      "retained": true,
+      "selection_rule": "candidate patches are applied to the current validation champion; retained only if validation Sharpe improves; test is not used for selection"
+    }
+  ]
+}

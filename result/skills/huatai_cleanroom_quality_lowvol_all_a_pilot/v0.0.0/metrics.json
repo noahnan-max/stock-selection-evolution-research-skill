@@ -1,0 +1,84 @@
+{
+  "skill_name": "huatai_cleanroom_quality_lowvol_all_a_pilot",
+  "version": "v0.0.0",
+  "splits": {
+    "train": {
+      "split": "train",
+      "status": "ok",
+      "coverage": "full",
+      "requested_start": "2014-12-31",
+      "requested_end": "2018-12-28",
+      "effective_start": "2014-12-31",
+      "effective_end": "2018-12-28",
+      "first_trade_date": "2015-01-05",
+      "permission": "strategy_generation_and_first_screening",
+      "metrics": {
+        "n_days": 969,
+        "cumulative_return": -0.117613,
+        "annual_return": -0.032016,
+        "annual_volatility": 0.258853,
+        "sharpe": 0.005223,
+        "max_drawdown": 0.328621,
+        "calmar": -0.097427,
+        "annual_turnover": 2.21221,
+        "monthly_win_rate": 0.416667,
+        "quarterly_win_rate": 0.4375,
+        "semiannual_win_rate": 0.5,
+        "annual_win_rate": 0.5,
+        "rebalance_count": 41
+      }
+    },
+    "valid": {
+      "split": "valid",
+      "status": "ok",
+      "coverage": "full",
+      "requested_start": "2018-12-28",
+      "requested_end": "2020-12-31",
+      "effective_start": "2018-12-28",
+      "effective_end": "2020-12-31",
+      "first_trade_date": "2018-12-28",
+      "permission": "version_retention_decision",
+      "metrics": {
+        "n_days": 487,
+        "cumulative_return": 0.439362,
+        "annual_return": 0.207385,
+        "annual_volatility": 0.223919,
+        "sharpe": 0.954264,
+        "max_drawdown": 0.187722,
+        "calmar": 1.104745,
+        "annual_turnover": 3.464692,
+        "monthly_win_rate": 0.416667,
+        "quarterly_win_rate": 0.625,
+        "semiannual_win_rate": 0.75,
+        "annual_win_rate": 1.0,
+        "rebalance_count": 24
+      }
+    },
+    "test": {
+      "split": "test",
+      "status": "ok",
+      "coverage": "full",
+      "requested_start": "2020-12-31",
+      "requested_end": "2026-04-30",
+      "effective_start": "2020-12-31",
+      "effective_end": "2026-04-30",
+      "first_trade_date": "2020-12-31",
+      "permission": "final_holdout_review_only",
+      "metrics": {
+        "n_days": 1289,
+        "cumulative_return": 0.725724,
+        "annual_return": 0.112572,
+        "annual_volatility": 0.182274,
+        "sharpe": 0.676717,
+        "max_drawdown": 0.179469,
+        "calmar": 0.627249,
+        "annual_turnover": 3.250154,
+        "monthly_win_rate": 0.515625,
+        "quarterly_win_rate": 0.681818,
+        "semiannual_win_rate": 0.727273,
+        "annual_win_rate": 0.833333,
+        "rebalance_count": 62
+      }
+    }
+  }
+}

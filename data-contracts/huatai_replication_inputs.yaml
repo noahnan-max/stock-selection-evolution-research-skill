@@ -1,0 +1,101 @@
+id: huatai-cleanroom-replication-inputs
+name: Huatai clean-room replication input snapshots
+status: draft
+owner: Noah
+purpose: Validate a clean-room implementation of a disclosed strategy self-evolution workflow.
+source:
+  type: jsonl
+  location: local frozen snapshots under prototype_output/snapshots
+  refresh: manual
+schema:
+  - name: daily_bar
+    type: dataset
+    required: true
+    unique: false
+    primary_key: false
+    description: One symbol-date adjusted daily bar with close, amount and trade_date.
+    classification: confidential
+  - name: fina_indicator
+    type: dataset
+    required: true
+    unique: false
+    primary_key: false
+    description: One symbol-report indicator row with ann_date and point-in-time financial factors.
+    classification: confidential
+  - name: index_daily
+    type: dataset
+    required: false
+    unique: false
+    primary_key: false
+    description: Benchmark index daily close for context.
+    classification: confidential
+  - name: daily_basic
+    type: dataset
+    required: true
+    unique: false
+    primary_key: false
+    description: One symbol-date valuation row with PB, PE_TTM, market value and dividend fields; rolling two-year dividend features are derived from this dataset.
+    classification: confidential
+  - name: stock_basic
+    type: dataset
+    required: true
+    unique: false
+    primary_key: false
+    description: Security metadata with industry and listing information used for industry grouping and listing-age filters.
+    classification: confidential
+  - name: feature_cache
+    type: derived_dataset
+    required: false
+    unique: false
+    primary_key: false
+    description: One rebalance-date-symbol feature row derived from market, financial, daily_basic and stock_basic snapshots for faster strategy iteration.
+    classification: confidential
+quality:
+  - name: market_rows_present
+    type: row_count
+    threshold: "> 0"
+    severity: error
+  - name: financial_rows_present
+    type: row_count
+    threshold: "> 0"
+    severity: error
+  - name: valuation_rows_present
+    type: row_count
+    threshold: "> 0"
+    severity: error
+  - name: no_future_financials
+    type: custom
+    threshold: "ann_date <= rebalance_date for selected features"
+    severity: error
+  - name: split_coverage
+    type: custom
+    threshold: "covered dates must be reported for each split"
+    severity: warn
+  - name: feature_cache_signature
+    type: custom
+    threshold: "cache signature must match source snapshots and raw feature lookback parameters"
+    severity: error
+sla:
+  freshness: frozen research snapshot
+  retention: keep all version result folders
+  recovery: rerun from local immutable jsonl snapshots
+lineage:
+  upstream:
+    - prototype_output/snapshots/huatai_zz500_2014_2026/canonical/daily_bar.jsonl
+    - prototype_output/snapshots/huatai_zz500_2014_2026/canonical/fina_indicator.jsonl
+    - prototype_output/snapshots/huatai_zz500_2014_2026/canonical/daily_basic.jsonl
+    - prototype_output/snapshots/huatai_zz500_2014_2026/canonical/stock_basic.jsonl
+    - prototype_output/snapshots/huatai_all_a_pilot_700_2014_2026/canonical/feature_cache.jsonl
+    - prototype_output/snapshots/bench_zz500_2020/index_daily.jsonl
+  downstream:
+    - huatai_cleanroom_replication/result/skills/huatai_cleanroom_quality_lowvol/v0.0.0
+security:
+  allowed_readers:
+    - local_research_user
+  allowed_writers:
+    - local_research_user
+  masking: []
+verification:
+  tests:
+    - python3 -m py_compile huatai_cleanroom_replication/*.py
+    - python3 huatai_cleanroom_replication/skill_strategy_backtest.py

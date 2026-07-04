@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+*.log
+*.sqlite
+*.db
+*.parquet
+*.feather
+*.pkl
+*.pickle
+data/raw/
+data/private/
+snapshots/private/
