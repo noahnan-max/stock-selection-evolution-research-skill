@@ -1,6 +1,6 @@
 ---
 name: stock-selection-evolution-research
-description: Use this skill when the user wants an AI Agent to replicate, audit, backtest, evolve, or document a stock-selection strategy from a research report or an existing investment logic. The skill enforces data contracts, train/validation/test isolation, versioned experiments, no-future-function checks, portfolio constraints, and holdout test review. It is designed for Workbuddy, Hermes, OpenClaw, Codex, or any Markdown-only Agent skill system.
+description: "把公开研报或既有选股逻辑变成可运行、可审计、可迭代的 clean-room 研究系统。Use when an AI Agent must replicate, audit, backtest, evolve, or document a stock-selection strategy with data contracts, train/validation/test isolation, versioned experiments, no-future-function checks, portfolio constraints, and holdout review. Research only; never output stock tips or return promises."
 ---
 
 # 选股策略自进化研究 Skill
@@ -2553,32 +2553,7 @@ version, parent_version, metric_before, metric_after, delta, changed_field, note
 
 只有当差异归因表完成后，才能进入下一轮迭代。
 
-## 46. Red Skill 上传版本建议
-
-如果平台只允许上传一个 Markdown 文件，上传本文件全文。
-
-如果平台区分“简介”和“正文”：
-
-- 简介使用 `red_skill_description.md`。
-- 正文使用本文件。
-
-如果平台有长度限制：
-
-1. 保留 frontmatter。
-2. 保留 0-19 节作为核心协议。
-3. 保留 20-24 节作为跨 Agent 和数据源适配。
-4. 保留 25-30 节作为执行蓝图和验收。
-5. 若仍超长，删除示例代码，但不能删除使用边界、样本隔离、未来函数防线和测试集复核规则。
-
-上传后建议用以下句子测试 Skill 是否生效：
-
-```text
-请使用这个 Skill。我的目标是复刻一篇选股策略自进化研报，数据源有 Tushare 和 AmazingData。你先不要写回测，先告诉我为了覆盖 2014-2018 训练集、2018-2020 验证集、2020-2026 测试集，需要哪些表和字段，以及哪些缺口会阻塞复刻。
-```
-
-合格回答应先做数据契约检查，不应直接给策略结论。
-
-## 47. 完成定义
+## 46. 完成定义
 
 只有同时满足以下条件，Agent 才能说“本轮 Skill 运行完成”：
 
